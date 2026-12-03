@@ -1,0 +1,9 @@
+linux-6.18.*/
+build-default/
+build-tiny/
+busybox-1.37.0/
+rootfs/*
+!rootfs/init
+*.cpio.gz
+*.tar.bz2
+*.tar.xz
